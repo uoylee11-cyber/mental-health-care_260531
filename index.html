@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>마음쉼표 · 직원 멘탈헬스 케어</title>
+  <meta name="description" content="직원들이 주기적으로 마음 상태를 점검하고, 가벼운 셀프케어 솔루션을 받고, 함께 웰빙 챌린지에 참여하는 공간" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 배경 장식 오브 -->
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- 헤더 -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="brand" href="#home"><span class="brand-mark">🌿</span> 마음쉼표</a>
+      <ul class="nav-links">
+        <li><a href="#why">왜 마음쉼표</a></li>
+        <li><a href="#check">자가진단</a></li>
+        <li><a href="#challenges">챌린지</a></li>
+        <li><a href="#resources">도움받기</a></li>
+      </ul>
+      <a href="#check" class="btn btn-primary btn-sm nav-cta">내 마음 점검</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 히어로 -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <span class="badge"><span class="pulse-dot"></span> 매주 1분, 나를 돌보는 시간</span>
+          <h1>지친 하루 속에서도<br /><em>단단해지는 마음</em></h1>
+          <p class="lead">
+            1분이면 충분합니다. 내 마음 상태를 점검하고, 오늘 나에게 꼭 맞는
+            셀프케어를 처방받아 보세요. 작은 습관이 모여 더 건강한 내가 됩니다.
+          </p>
+          <div class="hero-actions">
+            <a href="#check" class="btn btn-primary btn-lg">내 마음 점검하기 →</a>
+            <a href="#why" class="btn btn-ghost btn-lg">어떻게 도움이 되나요?</a>
+          </div>
+          <p class="hero-note" id="lastCheckNote"></p>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="glass-card breathe">
+            <div class="breathe-ring">
+              <div class="breathe-core">🧘‍♀️</div>
+            </div>
+            <p class="breathe-text">숨을 천천히 들이마시고…<br />다시 내쉬어 보세요</p>
+          </div>
+          <div class="float-chip chip-a">😌 오늘도 잘 쉬었어요</div>
+          <div class="float-chip chip-b">🌱 +3일 연속 점검</div>
+        </div>
+      </div>
+
+      <!-- 신뢰 지표 -->
+      <div class="container stats reveal">
+        <div class="stat"><strong data-count="1247">0</strong><span>이번 달 마음 점검</span></div>
+        <div class="stat"><strong data-count="312">0</strong><span>챌린지 참여 인원</span></div>
+        <div class="stat"><strong data-count="89">0</strong><span>“도움이 됐어요” %</span></div>
+        <div class="stat"><strong data-count="60">0</strong><span>점검 소요 시간(초)</span></div>
+      </div>
+    </section>
+
+    <!-- 왜 마음쉼표인가 -->
+    <section id="why" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">WHY 마음쉼표</span>
+          <h2>꾸준히 들여다볼수록,<br />마음은 분명히 달라집니다</h2>
+          <p>거창하지 않아도 괜찮아요. 작고 확실한 변화가 쌓이도록 설계했습니다.</p>
+        </div>
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <div class="why-icon">📊</div>
+            <h3>나를 객관적으로</h3>
+            <p>매주 1분 자가진단으로 막연한 기분을 점수로 확인하고, 변화의 흐름을 한눈에 봅니다.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-icon">💊</div>
+            <h3>지금 필요한 처방</h3>
+            <p>상태에 맞춰 호흡·산책·명상 등 부담 없이 바로 실천할 수 있는 셀프케어를 제안합니다.</p>
+          </article>
+          <article class="why-card reveal">
+            <div class="why-icon">🤝</div>
+            <h3>혼자가 아니라 함께</h3>
+            <p>동료들과 같은 챌린지에 참여하며 좋은 습관을 더 오래, 더 즐겁게 이어갑니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 자가진단 -->
+    <section id="check" class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">STEP 1 · 마음 점검</span>
+          <h2>오늘, 내 마음은 어떤가요?</h2>
+          <p>지난 한 주를 떠올리며 솔직하게 응답해 주세요. 약 1분이면 충분해요.</p>
+        </div>
+
+        <div id="quizArea" class="glass-card quiz reveal">
+          <form id="quizForm"></form>
+          <div class="quiz-footer">
+            <div class="progress-wrap">
+              <div class="progress-bar"><span id="progressFill"></span></div>
+              <span id="progressText" class="progress-text">0 / 0 응답</span>
+            </div>
+            <button type="button" id="submitBtn" class="btn btn-primary" disabled>결과 보기 →</button>
+          </div>
+        </div>
+
+        <div id="resultArea" class="glass-card result hidden"></div>
+      </div>
+    </section>
+
+    <!-- 챌린지 -->
+    <section id="challenges" class="section">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">STEP 2 · 함께하기</span>
+          <h2>함께하는 웰빙 챌린지</h2>
+          <p>혼자보다 함께라서 더 오래 가는 좋은 습관. 마음에 드는 챌린지에 참여해 보세요.</p>
+        </div>
+        <div id="challengeGrid" class="challenge-grid"></div>
+      </div>
+    </section>
+
+    <!-- 도움받기 -->
+    <section id="resources" class="section section-soft">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">언제든지</span>
+          <h2>전문적인 도움이 필요할 때</h2>
+          <p>힘든 마음이 오래 지속된다면 주저하지 말고 전문가의 도움을 받으세요. 그것은 가장 용기 있는 선택입니다.</p>
+        </div>
+        <div class="resource-grid">
+          <div class="resource-card reveal">
+            <h3>🏢 사내 EAP 상담</h3>
+            <p>임직원 심리상담 프로그램을 통해 비밀이 보장되는 전문 상담을 받을 수 있어요.</p>
+            <span class="resource-contact">인사팀 · 사내 포털 참고</span>
+          </div>
+          <div class="resource-card reveal">
+            <h3>📞 정신건강 위기상담</h3>
+            <p>24시간 운영되는 전화 상담으로 언제든 마음을 나눌 수 있어요.</p>
+            <span class="resource-contact">☎ 1577-0199</span>
+          </div>
+          <div class="resource-card reveal">
+            <h3>💚 자살예방 상담전화</h3>
+            <p>위급한 순간, 혼자가 아닙니다. 전문 상담원이 24시간 함께합니다.</p>
+            <span class="resource-contact">☎ 109</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 마무리 CTA -->
+    <section class="cta-band">
+      <div class="container reveal">
+        <h2>오늘의 작은 점검이,<br />내일의 단단한 나를 만듭니다</h2>
+        <a href="#check" class="btn btn-light btn-lg">지금 1분 투자하기 →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p class="footer-brand">🌿 마음쉼표</p>
+      <p class="disclaimer">
+        본 서비스의 자가진단은 의학적 진단을 대체하지 않으며, 셀프케어를 돕기 위한 참고용입니다.
+        입력한 응답은 이 브라우저에만 저장되며 외부로 전송되지 않습니다.
+      </p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
